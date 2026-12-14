@@ -1,5 +1,5 @@
 ---
-layout: canon
+layout: canon_with_toc
 title: On AI and AI Safety
 creation_date: 2026-12-14 16:31:53-05:00
 last_updated: 2026-12-14 16:31:53-05:00

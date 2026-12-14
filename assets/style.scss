@@ -100,6 +100,16 @@ blockquote, q {
   margin-right: 30px;
 }
 
+.toc {
+  line-height: 1.5;
+  text-align: left;
+  padding-left: 0;
+
+  &, ul {
+    list-style-type: none;
+  }
+}
+
 table {
 	padding: 0;
 }
