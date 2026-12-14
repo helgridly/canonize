@@ -1,8 +1,8 @@
 ---
 layout: canon
 title: On AI and AI Safety
-creation_date: 2026-12-20 XX:XX:XX-05:00
-last_updated: 2024-11-23 13:19:26+00:00
+creation_date: 2026-12-14 16:31:53-05:00
+last_updated: 2026-12-14 16:31:53-05:00
 mentions: ['']
 tags: ['discourse', 'pontificating']
 sources: []
