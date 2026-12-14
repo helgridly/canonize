@@ -12,7 +12,7 @@ window.onload = function() {
           if (item.tags 
               && !item.draft 
               && "/" + item.path + "/" != window.location.pathname) {
-            console.log("item.path", item.path, "window.location.pathname", window.location.pathname);
+            // console.log("item.path", item.path, "window.location.pathname", window.location.pathname);
             item.tags.forEach(tag => {
               tags.set(tag, tags.get(tag) || []);
               tags.get(tag).push(item);
